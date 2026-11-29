@@ -13,6 +13,7 @@ excerpt: "An archive of posts sorted by tag."
 {% for tag in sorted_tags %}
 <section class="tag-section">
   <h2 id="{{ tag[0] | slugify }}">{{ tag[0] }}</h2>
-  {% include post-list.html posts=tag[1] %}
+  {% assign tag_posts = tag[1] %}
+  {% include post-list.html posts=tag_posts %}
 </section>
 {% endfor %}
