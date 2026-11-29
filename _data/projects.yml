@@ -1,0 +1,39 @@
+# Projects, newest first. `fit: contain` with a `background` frames an image
+# that does not share the cards' wide aspect ratio (screenshots, app icons).
+# `offline: true` keeps a project that is no longer online listed, without a link.
+
+- name: Acutar.io
+  url: http://www.acutar.io/
+  image: acutario.jpg
+  tags: [Ruby on Rails]
+  description: Company leave time management tool. Forget complicated spreadsheets and complex applications. Plan time off the easy way.
+
+- name: Happie Maggie
+  offline: true
+  url: https://happiemaggie.herokuapp.com/
+  image: happiemaggie.jpg
+  year: 2016
+  tags: [JavaScript, Phaser]
+  description: Game made with Phaser to help raise awareness in our office (The Cocktail), so people don't feed our little pet dog :) (she gets sick)
+
+- name: Upcase Online
+  offline: true
+  url: https://upcase-online.herokuapp.com/
+  image: upcaseonline.jpg
+  description: A fake website for a startup that works in the text upcase market. I did it just for fun x)
+
+- name: BVB Android App
+  offline: true
+  url: https://play.google.com/store/apps/details?id=com.enoliglesias.bvb&hl=es
+  image: bvb-app-android.jpg
+  year: 2016
+  tags: [Cordova, Android]
+  description: Begin Vegan Begun Android mobile app. All vegan blog recipes in a great and simple app.
+
+- name: BVB iOS App
+  offline: true
+  url: https://itunes.apple.com/es/app/begin-vegan-begun-recetas/id1090760348?mt=8
+  image: bvb-app-ios.jpg
+  year: 2016
+  tags: [Cordova, iOS]
+  description: Begin Vegan Begun iOS mobile app. All vegan blog recipes in a great and simple app.

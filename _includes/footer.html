@@ -1,3 +1,6 @@
-{% if site.owner.google.ad-client and site.owner.google.ad-slot %}{% include ad-footer.html %}{% endif %}
-
-<span>{{ site.title}} &copy; {{ site.time | date: '%Y' }}</span>
+<footer class="site-footer">
+  <div class="wrap">
+    <span>{{ site.title }} &copy; {{ site.time | date: '%Y' }} {{ site.owner.name }}</span>
+    <a href="{{ '/feed.xml' | relative_url }}"><i class="fa fa-rss" aria-hidden="true"></i> Feed</a>
+  </div>
+</footer>

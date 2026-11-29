@@ -1,0 +1,16 @@
+<header class="site-header">
+  <div class="wrap">
+    {% assign title_words = site.title | split: ' ' %}
+    <a href="{{ '/' | relative_url }}" class="site-title" rel="home" aria-label="{{ site.title }}">{{ title_words | first }}{% if title_words.size > 1 %}<span>{{ site.title | remove_first: title_words[0] | strip }}</span>{% endif %}</a>
+    <nav class="site-nav" aria-label="Main">
+      {% for link in site.data.navigation %}
+        {% if link.url contains 'http' %}
+          <a href="{{ link.url }}" target="_blank" rel="noopener">{{ link.title }}</a>
+        {% else %}
+          {% assign link_path = link.url | append: '/' | replace: '//', '/' %}
+          <a href="{{ link.url | relative_url }}"{% if page.url == link_path or page.url contains link_path and link_path != '/' %} aria-current="page"{% endif %}>{{ link.title }}</a>
+        {% endif %}
+      {% endfor %}
+    </nav>
+  </div>
+</header>

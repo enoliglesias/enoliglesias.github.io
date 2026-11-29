@@ -1,0 +1,14 @@
+---
+layout: default
+---
+
+<section class="intro">
+  <img src="{{ '/images/' | append: site.owner.avatar | relative_url }}" class="intro-photo" width="140" height="140" alt="{{ site.owner.name }}">
+  <div class="intro-text">
+    <h1 class="intro-name">{{ site.owner.name }}</h1>
+    <p class="intro-description">{{ site.description }}</p>
+    {% include social-links.html %}
+  </div>
+</section>
+
+{{ content }}

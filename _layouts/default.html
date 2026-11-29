@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+{% include head.html %}
+</head>
+
+<body class="layout-{{ page.layout }}">
+
+{% include header.html %}
+
+<main id="main" class="wrap">
+  {{ content }}
+</main>
+
+{% include footer.html %}
+
+{% include scripts.html %}
+
+</body>
+</html>

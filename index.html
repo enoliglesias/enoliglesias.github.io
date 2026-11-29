@@ -1,13 +1,25 @@
 ---
-layout: page
-search_omit: true
-excerpt: Undefined Method is the personal blog of Enol Iglesias, a Ruby on Rails and Elixir developer that blogs about coding, techs, ideas... Everybody is welcome!
-tags: undefined method, enol iglesias, ruby on rails, ruby, coding blog, developer
+layout: home
+excerpt: Undefined Method is the personal blog of Enol Iglesias, a software developer that blogs about coding, techs, ideas... Everybody is welcome!
+tags: undefined method, enol iglesias, ruby on rails, ruby, elixir, rust, c, coding blog, developer
 ---
 
-<h3 class="latest-home">Latest 10 posts</h3>
-<ul class="post-list">
-{% for post in site.posts limit:10 %}
-  <li><article><a href="{{ site.url }}{{ post.url }}">{{ post.title }} <span class="entry-date"><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%B %d, %Y" }}</time></span>{% if post.excerpt %} <span class="excerpt">{{ post.excerpt }}</span>{% endif %}</a></article></li>
-{% endfor %}
-</ul>
+<section class="home-section">
+  <header class="section-header">
+    <h2>Latest projects</h2>
+    <a href="{{ '/projects/' | relative_url }}">All projects &rarr;</a>
+  </header>
+  <div class="project-grid">
+    {% for project in site.data.projects limit:3 %}
+      {% include project-card.html project=project %}
+    {% endfor %}
+  </div>
+</section>
+
+<section class="home-section">
+  <header class="section-header">
+    <h2>Latest posts</h2>
+    <a href="{{ '/blog/' | relative_url }}">All posts &rarr;</a>
+  </header>
+  {% include post-list.html posts=site.posts limit=5 %}
+</section>

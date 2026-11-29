@@ -2,11 +2,10 @@
 
 title: Undefined Method
 locale: en_US
-description: Software developer. Coding with Ruby on Rails and Elixir. Working @ <a href="https://www.bizneo.com/" target="_blank" title="Bizneo">Bizneo</a>
-logo: site-logo.png
-logo_draw: logo.svg
-search: true
-url: http://undefinedmethod.com
+description: Software developer. Coding with Ruby on Rails and Elixir. Working @ <a href="https://www.bizneo.com/" target="_blank" rel="noopener">Bizneo</a>
+logo_draw: logo.png
+url: https://enoliglesias.github.io
+baseurl: ""
 
 # Jekyll configuration
 
@@ -16,7 +15,7 @@ highlighter: rouge
 sass:
   sass_dir: _sass
   style: compressed
-gems:
+plugins:
   - jekyll-sitemap
 
 kramdown:
@@ -27,12 +26,9 @@ kramdown:
   syntax_highlighter: rouge
   entity_output: as_char
   toc_levels: 1..2
-  enable_coderay: false
-
-mathjax: true
 
 include: [".htaccess"]
-exclude: ["lib", "config.rb", "Capfile", "config", "log", "Rakefile", "Rakefile.rb", "tmp", "less", "*.sublime-project", "*.sublime-workspace", "test", "spec", "Gruntfile.js", "package.json", "node_modules", "Gemfile", "Gemfile.lock", "LICENSE", "README.md", "vendor"]
+exclude: ["lib", "config.rb", "Capfile", "config", "log", "Rakefile", "Rakefile.rb", "tmp", "less", "*.sublime-project", "*.sublime-workspace", "test", "spec", "node_modules", "Gemfile", "Gemfile.lock", "LICENSE", "README.md", "vendor"]
 
 
 # Site owner
@@ -40,22 +36,14 @@ owner:
   name: Enol Iglesias
   avatar: bio-photo.jpg
   email: info@undefinedmethod.com
-  spotify: demenzial
   disqus-shortname: undefinedmethod
-  twitter: enoliglesias
-  facebook: enoliglesias
   github: enoliglesias
-  stackexchange: #http://stackoverflow.com/users/123456/username
   linkedin: enoliglesias
+  twitter: enoliglesias
   instagram: enoliglesias
-  flickr: #username
+  spotify: demenzial
+  facebook: enoliglesias
   tumblr: enoliglesias
   pinterest: enoliglesias
-  weibo: #userid
   google:
-    plus: #username
-    analytics: UA-70084257-1
-    verify:
-    ad-client:
-    ad-slot:
-  bing-verify:
+    tag-manager: GTM-NBWWPT
