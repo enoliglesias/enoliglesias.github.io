@@ -4,7 +4,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{{ share_title | strip }}">
 {% if page.excerpt %}<meta name="twitter:description" content="{{ page.excerpt | strip_html | strip_newlines | strip }}">{% endif %}
-{% if site.owner.twitter %}<meta name="twitter:site" content="@{{ site.owner.twitter }}">{% endif %}
+{% if site.owner.x %}<meta name="twitter:site" content="@{{ site.owner.x }}">{% endif %}
 <meta name="twitter:image" content="{{ '/images/' | append: share_image | absolute_url }}">
 <!-- Open Graph -->
 <meta property="og:locale" content="{{ site.locale }}">

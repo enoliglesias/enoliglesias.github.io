@@ -2,7 +2,7 @@
 
 title: Undefined Method
 locale: en_US
-description: Software developer. Coding with Ruby on Rails and Elixir. Working @ <a href="https://www.bizneo.com/" target="_blank" rel="noopener">Bizneo</a>
+description: Software developer who leads teams. Coding with Elixir and Phoenix, and building with AI agents. Working @ <a href="https://www.bizneo.com/" target="_blank" rel="noopener">Bizneo</a>
 logo_draw: share.png
 url: https://enoliglesias.dev
 baseurl: ""
@@ -36,10 +36,9 @@ owner:
   name: Enol Iglesias
   avatar: bio-photo.jpg
   email: info@undefinedmethod.com
-  disqus-shortname: undefinedmethod
   github: enoliglesias
   linkedin: enoliglesias
-  twitter: enoliglesias
+  x: enoliglesias
   instagram: enoliglesias
   spotify: demenzial
   tumblr: enoliglesias

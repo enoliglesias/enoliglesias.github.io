@@ -27,13 +27,6 @@ layout: default
     {{ content }}
   </div>
 
-  {% if site.owner.disqus-shortname and page.comments %}
-  <section class="comments">
-    <div id="disqus_thread"></div>
-    {% include disqus-comments.html %}
-  </section>
-  {% endif %}
-
   {% if page.previous or page.next %}
   <nav class="pagination" aria-label="More posts">
     {% if page.previous %}

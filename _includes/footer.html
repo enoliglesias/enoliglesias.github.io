@@ -1,6 +1,6 @@
 <footer class="site-footer">
   <div class="wrap">
     <span>{{ site.title }} &copy; {{ site.time | date: '%Y' }} {{ site.owner.name }}</span>
-    <a href="{{ '/feed.xml' | relative_url }}"><i class="fa fa-rss" aria-hidden="true"></i> Feed</a>
+    <a href="{{ '/feed.xml' | relative_url }}">{% include icon.html name="rss" %} Feed</a>
   </div>
 </footer>

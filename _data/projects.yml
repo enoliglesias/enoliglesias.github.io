@@ -1,22 +1,18 @@
-# Projects, newest first. `fit: contain` with a `background` frames an image
-# that does not share the cards' wide aspect ratio (screenshots, app icons).
+# Projects, newest first. Images sit on a neutral mat, whatever their shape.
 # `offline: true` keeps a project that is no longer online listed, without a link.
 
 - name: Lifepad
   url: https://lifepad.enoliglesias.dev/
   source: https://github.com/enoliglesias/lifepad
   image: lifepad.webp
-  fit: contain
-  background: "#0c0d10"
   year: 2026
   tags: [C, LVGL, ESP32-S3]
-  description: "A life counter for Magic: The Gathering that lies in the middle of the table. A 4-inch touch screen that every player reads and taps from their own side, with commander damage, turns, history with undo and playgroup records."
+  description: "A life counter for Magic: The Gathering that lies in the middle of the table. It is a 4-inch touch screen that every player reads and taps from their own side, and it keeps commander damage, turns, an undo history and playgroup records."
 
 - name: Instapress
   url: https://github.com/enoliglesias/instapress
   source: https://github.com/enoliglesias/instapress
   image: instapress.png
-  fit: contain
   year: 2026
   tags: [Rust, Tauri]
   description: Desktop app for Windows and macOS that turns one of your Instagram posts or reels into a WordPress draft, with an editable caption and the picture of your choice.

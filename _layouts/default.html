@@ -6,9 +6,11 @@
 
 <body class="layout-{{ page.layout }}">
 
+<a class="skip-link" href="#main">Skip to content</a>
+
 {% include header.html %}
 
-<main id="main" class="wrap">
+<main id="main" class="wrap" tabindex="-1">
   {{ content }}
 </main>
 

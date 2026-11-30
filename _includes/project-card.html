@@ -1,6 +1,6 @@
 {% assign project = include.project %}
 <article class="project{% if project.offline %} is-offline{% endif %}">
-  <div class="project-image{% if project.fit == 'contain' %} is-contained{% endif %}"{% if project.background %} style="background-color: {{ project.background }}"{% endif %}>
+  <div class="project-image">
     <img src="{{ '/images/' | append: project.image | relative_url }}" alt="" loading="lazy">
   </div>
   <div class="project-body">
@@ -13,7 +13,7 @@
       {% if project.offline %}<li class="is-muted">No longer online</li>{% endif %}
     </ul>
     {% if project.source and project.source != project.url %}
-    <a class="project-source" href="{{ project.source }}" target="_blank" rel="noopener"><i class="fa fa-github" aria-hidden="true"></i> Source</a>
+    <a class="project-source" href="{{ project.source }}" target="_blank" rel="noopener">{% include icon.html name="github" %} Source</a>
     {% endif %}
   </div>
 </article>
