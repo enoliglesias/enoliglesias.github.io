@@ -1,7 +1,6 @@
 <header class="site-header">
   <div class="wrap">
-    {% assign title_words = site.title | split: ' ' %}
-    <a href="{{ '/' | relative_url }}" class="site-title" rel="home" aria-label="{{ site.title }}">{{ title_words | first }}{% if title_words.size > 1 %}<span>{{ site.title | remove_first: title_words[0] | strip }}</span>{% endif %}</a>
+    <a href="{{ '/' | relative_url }}" class="site-title" rel="home" aria-label="{{ site.title }}">{% include logo-mark.svg %}<span>{{ site.title | downcase | replace: ' ', '_' }}</span><span class="site-cursor"></span></a>
     <nav class="site-nav" aria-label="Main">
       {% for link in site.data.navigation %}
         {% if link.url contains 'http' %}

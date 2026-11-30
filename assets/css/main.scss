@@ -140,22 +140,50 @@ hr {
   }
 }
 
-/* Echoes the black and white logo: the second word sits on an inverted bar. */
+/* The logo: the um mark, then the title written as a method name with a terminal cursor. */
 .site-title {
+  display: inline-flex;
+  align-items: center;
   font-family: var(--font-mono);
   font-weight: 700;
   font-size: 1.05rem;
   letter-spacing: -0.02em;
   text-decoration: none;
   white-space: nowrap;
+}
 
-  span {
-    display: inline-block;
-    margin-left: 0.3em;
-    padding: 0 0.35em;
-    background: var(--strong);
-    color: var(--on-strong);
-    border-radius: 3px;
+.site-mark {
+  flex: none;
+  margin-right: 0.6rem;
+}
+
+.site-mark-tile {
+  fill: var(--strong);
+}
+
+.site-mark-ink {
+  fill: var(--bg);
+}
+
+.site-cursor {
+  display: inline-block;
+  width: 0.5em;
+  height: 1.05em;
+  margin-left: 0.06em;
+  background: currentColor;
+  transform: translateY(0.08em);
+  animation: blink 1.1s steps(1) infinite;
+}
+
+@keyframes blink {
+  50% {
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .site-cursor {
+    animation: none;
   }
 }
 
