@@ -724,15 +724,24 @@ div.highlighter-rouge {
 }
 
 .skills {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
-  column-gap: 2rem;
-  padding: 0;
-  list-style: none;
+  margin: 0;
+  border-top: 1px solid var(--border);
 
-  li {
-    padding: 0.5rem 0;
+  div {
+    display: grid;
+    grid-template-columns: 10rem 1fr;
+    gap: 0.25rem 1.5rem;
+    padding: 0.75rem 0;
     border-bottom: 1px solid var(--border);
+  }
+
+  dt {
+    font-weight: 600;
+  }
+
+  dd {
+    margin: 0;
+    color: var(--muted);
   }
 }
 
@@ -822,6 +831,10 @@ div.highlighter-rouge {
   .about-photo {
     width: 120px;
     height: 120px;
+  }
+
+  .skills div {
+    grid-template-columns: 1fr;
   }
 
   .pagination {
