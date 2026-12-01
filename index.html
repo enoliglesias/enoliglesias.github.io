@@ -10,8 +10,8 @@ tags: undefined method, enol iglesias, elixir, phoenix, ai agents, team leadersh
     <a href="{{ '/projects/' | relative_url }}">All projects &rarr;</a>
   </header>
   <div class="project-grid">
-    {% for project in site.data.projects limit:3 %}
-      {% include project-card.html project=project %}
+    {% for project in site.data.projects %}
+      {% unless project.offline %}{% include project-card.html project=project %}{% endunless %}
     {% endfor %}
   </div>
 </section>

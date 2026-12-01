@@ -17,7 +17,24 @@
   tags: [Rust, Tauri]
   description: Desktop app for Windows and macOS that turns one of your Instagram posts or reels into a WordPress draft, with an editable caption and the picture of your choice.
 
+- name: Daily Randomizer
+  url: https://github.com/enoliglesias/daily-randomizer
+  source: https://github.com/enoliglesias/daily-randomizer
+  image: daily-randomizer.webp
+  year: 2026
+  tags: [JavaScript, Chrome extension]
+  description: A Chrome extension for Google Meet that puts everyone in the call in a random order for the daily stand-up, then goes through the list as each person takes their turn.
+
+- name: Escape from the Pinkies
+  url: https://enoliglesias.dev/escape-from-the-pinkies/
+  source: https://github.com/enoliglesias/escape-from-the-pinkies
+  image: escape-from-the-pinkies.webp
+  year: 2016
+  tags: [JavaScript, Phaser]
+  description: A small arcade game, my first one with Phaser. Run and jump around a cave, shoot the pinkies and grab the rubies before they get you.
+
 - name: Acutar.io
+  offline: true
   url: http://www.acutar.io/
   image: acutario.jpg
   tags: [Ruby on Rails]
