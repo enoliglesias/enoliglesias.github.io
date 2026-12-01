@@ -1,8 +1,8 @@
-<ul class="post-list">
+<ul class="post-list{% if include.date == 'year' %} is-compact{% endif %}">
 {% for post in include.posts limit: include.limit %}
   <li>
     <a href="{{ post.url | relative_url }}">
-      <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%b %-d, %Y" }}</time>
+      <time datetime="{{ post.date | date_to_xmlschema }}">{% if include.date == 'year' %}{{ post.date | date: "%Y" }}{% else %}{{ post.date | date: "%b %-d, %Y" }}{% endif %}</time>
       <span class="post-title">{{ post.title }}</span>
       {% if post.excerpt %}<span class="post-excerpt">{{ post.excerpt | strip_html | strip_newlines | truncate: 160 }}</span>{% endif %}
     </a>

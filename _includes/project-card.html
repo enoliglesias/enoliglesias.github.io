@@ -13,7 +13,7 @@
       {% if project.offline %}<li class="is-muted">No longer online</li>{% endif %}
     </ul>
     {% if project.source and project.source != project.url %}
-    <a class="project-source" href="{{ project.source }}" target="_blank" rel="noopener">{% include icon.html name="github" %} Source</a>
+    <a class="project-source" href="{{ project.source }}" target="_blank" rel="noopener" title="Source code">{% include icon.html name="github" %}<span class="sr-only">Source code of {{ project.name }}</span></a>
     {% endif %}
   </div>
 </article>

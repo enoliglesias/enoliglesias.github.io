@@ -6,7 +6,7 @@ tags: undefined method, enol iglesias, elixir, phoenix, ai agents, team leadersh
 
 <section class="home-section">
   <header class="section-header">
-    <h2>Latest projects</h2>
+    <h2>Projects</h2>
     <a href="{{ '/projects/' | relative_url }}">All projects &rarr;</a>
   </header>
   <div class="project-grid">
@@ -18,8 +18,8 @@ tags: undefined method, enol iglesias, elixir, phoenix, ai agents, team leadersh
 
 <section class="home-section">
   <header class="section-header">
-    <h2>Latest posts</h2>
+    <h2>Writing</h2>
     <a href="{{ '/blog/' | relative_url }}">All posts &rarr;</a>
   </header>
-  {% include post-list.html posts=site.posts limit=5 %}
+  {% include post-list.html posts=site.posts limit=5 date="year" %}
 </section>

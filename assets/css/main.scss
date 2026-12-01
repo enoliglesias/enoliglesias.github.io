@@ -281,31 +281,33 @@ hr {
    Home
    ========================================================================== */
 
+/* The home page hangs on two columns: a 10rem column for the photo and the
+   section labels, and the content beside it. */
 .intro {
-  display: flex;
-  align-items: center;
-  gap: 2rem;
-  padding: 4rem 0 3rem;
+  display: grid;
+  grid-template-columns: 10rem 1fr;
+  align-items: end;
+  gap: 0 2rem;
+  padding: 5rem 0 3rem;
+  border-bottom: 1px solid var(--text);
 }
 
 .intro-photo {
-  flex: none;
-  width: 140px;
-  height: 140px;
-  border-radius: 50%;
+  width: 10rem;
+  height: 10rem;
   object-fit: cover;
   filter: grayscale(1);
 }
 
 .intro-name {
   margin: 0;
-  font-size: clamp(2.25rem, 5vw, 3rem);
-  letter-spacing: -0.02em;
-  line-height: 1.1;
+  font-size: clamp(3rem, 8vw, 5.5rem);
+  letter-spacing: -0.04em;
+  line-height: 0.95;
 }
 
 .intro-description {
-  margin: 0.5rem 0 1rem;
+  margin: 1rem 0;
   font-size: var(--text-lg);
   color: var(--muted);
 
@@ -341,25 +343,43 @@ hr {
 }
 
 .home-section {
-  margin-top: 2.5rem;
+  display: grid;
+  grid-template-columns: 10rem 1fr;
+  gap: 0 2rem;
+  padding: 2rem 0 2.5rem;
+  border-bottom: 1px solid var(--border);
+
+  &:last-child {
+    border-bottom: 0;
+  }
+
+  /* The first row lines up with the section label. */
+  .post-list {
+    margin-top: -1rem;
+    border-top: 0;
+  }
+
+  .post-list li:last-child {
+    border-bottom: 0;
+  }
 }
 
 .section-header {
   display: flex;
-  align-items: baseline;
-  justify-content: space-between;
-  gap: 1rem;
-  margin-bottom: 1.25rem;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.5rem;
 
   h2 {
     margin: 0;
-    font-size: var(--text-xl);
+    font-family: var(--font-mono);
+    font-size: var(--text-base);
   }
 
   a {
     color: var(--muted);
     font-weight: 600;
-    font-size: var(--text-base);
+    font-size: var(--text-sm);
     text-decoration: none;
     white-space: nowrap;
   }
@@ -373,33 +393,43 @@ hr {
    Projects
    ========================================================================== */
 
-.project-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
-  gap: 1.25rem;
-}
-
+/* Projects are rows: the image on the left, the text beside it. */
 .project {
   position: relative;
   display: flex;
-  flex-direction: column;
-  border: 1px solid var(--border);
-  border-radius: var(--radius);
-  overflow: hidden;
-  background: var(--bg);
-  transition: border-color 0.15s;
+  gap: 1.5rem;
+  padding: 1.25rem 0;
+  border-bottom: 1px solid var(--border);
+
+  &:first-child {
+    padding-top: 0;
+  }
+
+  &:last-child {
+    padding-bottom: 0;
+    border-bottom: 0;
+  }
 
   &:not(.is-offline):hover {
-    border-color: color-mix(in srgb, var(--text) 30%, var(--border));
+    .project-image {
+      border-color: color-mix(in srgb, var(--text) 35%, var(--border));
+    }
+
+    .project-name a {
+      text-decoration: underline;
+    }
   }
 }
 
 /* Every image sits whole on the same neutral mat, whatever its shape or colors. */
 .project-image {
   position: relative;
-  aspect-ratio: 300 / 137;
+  flex: none;
+  width: 200px;
+  aspect-ratio: 4 / 3;
   background: var(--surface);
-  border-bottom: 1px solid var(--border);
+  border: 1px solid var(--border);
+  transition: border-color 0.15s;
 
   img {
     position: absolute;
@@ -418,14 +448,15 @@ hr {
 }
 
 .project-body {
+  position: relative;
   display: flex;
   flex-direction: column;
   flex: 1;
-  padding: 1rem 1.25rem 1.25rem;
 }
 
 .project-name {
   margin: 0 0 0.25rem;
+  padding-right: 2.5rem;
   font-size: var(--text-lg);
 
   a {
@@ -471,17 +502,17 @@ hr {
   }
 }
 
+/* A 44 px target centered on the name's line, with the glyph flush with the text edge. */
 .project-source {
-  position: relative;
+  position: absolute;
+  top: -0.625rem;
+  right: -0.75rem;
   z-index: 1;
-  display: inline-flex;
-  align-items: center;
-  gap: 0.5rem;
-  align-self: flex-start;
-  min-height: 44px;
-  margin-top: 0.25rem;
-  font-size: var(--text-sm);
-  font-weight: 600;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  font-size: var(--text-lg);
   color: var(--muted);
   text-decoration: none;
 
@@ -524,7 +555,12 @@ hr {
     padding-top: 0.25rem;
     font-family: var(--font-mono);
     font-size: var(--text-sm);
+    font-variant-numeric: tabular-nums;
     color: var(--muted);
+  }
+
+  &.is-compact a {
+    grid-template-columns: 4rem 1fr;
   }
 
   .post-title {
@@ -714,11 +750,12 @@ div.highlighter-rouge {
   }
 }
 
-.about-photo {
+/* Square like the home photo; the extra class beats the rounded corners of .entry-content img. */
+.about .about-photo {
   flex: none;
   width: 180px;
   height: 180px;
-  border-radius: var(--radius);
+  border-radius: 0;
   object-fit: cover;
   filter: grayscale(1);
 }
@@ -796,15 +833,39 @@ div.highlighter-rouge {
   }
 
   .intro {
-    flex-direction: column;
-    align-items: flex-start;
+    grid-template-columns: 1fr;
     gap: 1.25rem;
     padding-top: 2.5rem;
   }
 
   .intro-photo {
-    width: 96px;
-    height: 96px;
+    width: 6rem;
+    height: 6rem;
+  }
+
+  .home-section {
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+  }
+
+  .section-header {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: baseline;
+  }
+
+  .project {
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .project-image {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+  }
+
+  .post-list.is-compact a {
+    grid-template-columns: 1fr;
   }
 
   .entry {
@@ -828,7 +889,7 @@ div.highlighter-rouge {
     font-size: var(--text-md);
   }
 
-  .about-photo {
+  .about .about-photo {
     width: 120px;
     height: 120px;
   }
