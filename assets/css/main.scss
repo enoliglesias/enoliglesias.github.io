@@ -65,7 +65,12 @@ html {
   text-size-adjust: 100%;
 }
 
+/* Short pages keep the footer at the bottom of the window. */
 body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  min-height: 100dvh;
   margin: 0;
   background: var(--bg);
   color: var(--text);
@@ -243,6 +248,8 @@ hr {
 }
 
 #main {
+  flex: 1 0 auto;
+  width: 100%;
   padding-bottom: 4rem;
 
   &:focus {
@@ -603,6 +610,13 @@ hr {
   }
 }
 
+/* The 404 headline reads as the error the site is named after. */
+.entry-title-mono {
+  font-family: var(--font-mono);
+  font-size: 0.75em;
+  letter-spacing: -0.02em;
+}
+
 .entry-intro {
   margin: 0.75rem 0 0;
   font-size: var(--text-lg);
@@ -649,21 +663,65 @@ hr {
   a:hover {
     color: var(--text);
   }
+}
 
-  span {
-    margin-left: 0.25rem;
-    opacity: 0.6;
+/* One row per tag: the tag in the label column, its post titles beside it. */
+.tag-section {
+  display: grid;
+  grid-template-columns: 10rem 1fr;
+  gap: 0.25rem 2rem;
+  padding: 0.75rem 0;
+  border-bottom: 1px solid var(--border);
+
+  &:first-of-type {
+    border-top: 1px solid var(--border);
+  }
+
+  .tag-name {
+    margin: 0;
+    font-family: var(--font-mono);
+    font-size: var(--text-base);
+    line-height: inherit;
+    scroll-margin-top: 80px;
+  }
+
+  /* Coming from a post's tag, mark the one that was picked. */
+  .tag-name:target {
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 0.2em;
   }
 }
 
-.tag-index {
-  margin-bottom: 1rem;
-}
+.tag-posts {
+  margin: 0;
+  padding: 0;
+  list-style: none;
 
-.tag-section h2 {
-  font-family: var(--font-mono);
-  font-size: var(--text-md);
-  scroll-margin-top: 80px;
+  li {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 1rem;
+    padding: 0.125rem 0;
+  }
+
+  a {
+    font-weight: 600;
+    text-decoration: none;
+  }
+
+  a:hover {
+    text-decoration: underline;
+  }
+
+  time {
+    flex: none;
+    font-family: var(--font-mono);
+    font-size: var(--text-sm);
+    font-variant-numeric: tabular-nums;
+    color: var(--muted);
+  }
 }
 
 .entry-content {
@@ -894,7 +952,8 @@ div.highlighter-rouge {
     height: 120px;
   }
 
-  .skills div {
+  .skills div,
+  .tag-section {
     grid-template-columns: 1fr;
   }
 
