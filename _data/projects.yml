@@ -25,6 +25,13 @@
   tags: [JavaScript, Chrome extension]
   description: A Chrome extension for Google Meet that puts everyone in the call in a random order for the daily stand-up, then goes through the list as each person takes their turn.
 
+- name: Happie Maggie
+  url: https://happiemaggie.enoliglesias.dev/
+  image: happie-maggie.webp
+  year: 2016
+  tags: [JavaScript, Phaser, Ruby on Rails]
+  description: A game a few of us made at The Cocktail so people would stop feeding Maggie, the office dog. She runs through the office jumping over the food that keeps landing on the floor, and every bite she eats makes her a bit sadder.
+
 - name: Escape from the Pinkies
   url: https://enoliglesias.dev/escape-from-the-pinkies/
   source: https://github.com/enoliglesias/escape-from-the-pinkies
@@ -39,14 +46,6 @@
   image: acutario.jpg
   tags: [Ruby on Rails]
   description: Company leave time management tool. Forget complicated spreadsheets and complex applications. Plan time off the easy way.
-
-- name: Happie Maggie
-  offline: true
-  url: https://happiemaggie.herokuapp.com/
-  image: happiemaggie.jpg
-  year: 2016
-  tags: [JavaScript, Phaser]
-  description: Game made with Phaser to help raise awareness in our office (The Cocktail), so people don't feed our little pet dog :) (she gets sick)
 
 - name: Upcase Online
   offline: true
