@@ -10,6 +10,13 @@
   tags: [C, LVGL, ESP32-S3]
   description: "A life counter for Magic: The Gathering that lies in the middle of the table. It is a 4-inch touch screen that every player reads and taps from their own side, and it keeps commander damage, turns, an undo history and playgroup records."
 
+- name: Friday Night Draft
+  url: https://friday-night-draft.enoliglesias.dev/
+  image: friday-night-draft.webp
+  year: 2026
+  tags: [JavaScript, Phaser]
+  description: A pixel-art run-and-gun for one or two players that Rubo and I are making. It's Friday night, zombies have overrun the streets and the draft at the bar can't start without the neighbours, so you rescue them with toy pistols that fire cards, all the way through the shopping centre and the last metro.
+
 - name: Instapress
   url: https://github.com/enoliglesias/instapress
   source: https://github.com/enoliglesias/instapress
@@ -25,13 +32,6 @@
   year: 2026
   tags: [JavaScript, Chrome extension]
   description: A Chrome extension for Google Meet that puts everyone in the call in a random order for the daily stand-up, then goes through the list as each person takes their turn.
-
-- name: Friday Night Draft
-  url: https://friday-night-draft.enoliglesias.dev/
-  image: friday-night-draft.webp
-  year: 2026
-  tags: [JavaScript, Phaser]
-  description: A pixel-art run-and-gun for one or two players that Rubo and I are making. It's Friday night, zombies have overrun the streets and the draft at the bar can't start without the neighbours, so you rescue them with toy pistols that fire cards, all the way through the shopping centre and the last metro.
 
 - name: Happie Maggie
   url: https://happiemaggie.enoliglesias.dev/
